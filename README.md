@@ -2,15 +2,16 @@
 
 Interface web de uma plataforma de Banco de Tempo para o ambiente universitário, desenvolvida como Trabalho de Conclusão de Curso em Tecnologias da Informação e Comunicação (UFSC, campus Araranguá).
 
-> **Este repositório contém apenas o front-end.** O código completo (front-end, back-end e banco de dados) está em
-> **[Infinitevoid0/TIME-BANK-UNIVERSITARIO](https://github.com/Infinitevoid0/TIME-BANK-UNIVERSITARIO)**.
+> **Este repositório contém apenas o front-end.**
+> * O back-end está em **[Infinitevoid0/time-bank-universitario-backend](https://github.com/Infinitevoid0/time-bank-universitario-backend)**.
+> * O código completo (front-end, back-end e banco de dados) está em **[Infinitevoid0/TIME-BANK-UNIVERSITARIO](https://github.com/Infinitevoid0/TIME-BANK-UNIVERSITARIO)**.
 
 ## Sobre o projeto
 
 TCC: *Desenvolvimento de uma Plataforma Web de Banco de Tempo para o Ambiente Universitário: Foco na Arquitetura Front-End e Interface do Usuário.*
 Autor: Gabriel Guterro F. B. S. de Souza. Orientadora: Profa. Aline de Brittos Valdati.
 
-O trabalho foi dividido em três frentes: front-end (este repositório), back-end (Gerhardt, 2026) e engenharia de requisitos (Scotti, 2026).
+O trabalho foi dividido em três frentes: front-end (este repositório), [back-end](https://github.com/Infinitevoid0/time-bank-universitario-backend) (Gerhardt, 2026) e engenharia de requisitos (Scotti, 2026).
 
 ## Versões
 
@@ -41,7 +42,7 @@ Para abrir uma versão específica: `git checkout v1.0.0` ou `git checkout v2.0.
 
 ## Como executar
 
-O front-end consome a API REST do back-end, que está no [repositório completo](https://github.com/Infinitevoid0/TIME-BANK-UNIVERSITARIO). Para usar a plataforma de ponta a ponta, suba o back-end por lá. Para subir a aplicação inteira (front-end, back-end e PostgreSQL), use o `docker-compose` do repositório completo.
+O front-end consome a API REST do back-end, que está no [repositório do back-end](https://github.com/Infinitevoid0/time-bank-universitario-backend). Para usar a plataforma de ponta a ponta, suba o back-end por lá. Para subir a aplicação inteira (front-end, back-end e PostgreSQL), use o `docker-compose` do [repositório completo](https://github.com/Infinitevoid0/TIME-BANK-UNIVERSITARIO).
 
 ### Desenvolvimento local (sem Docker)
 
